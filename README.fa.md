@@ -75,16 +75,18 @@
       <td align="right"><a href="https://github.com/iAlirezaaa/veyra-browser"><b>Veyra</b></a></td>
       <td align="right" dir="rtl">محیط مرورگر محلی‌محور و دوزبانه برای سامان‌دهی تب‌ها، نشانک‌ها و آرشیو انتخابی گفت‌وگوهای هوش مصنوعی.</td>
     </tr>
-    <tr>
-      <td align="right"><a href="https://github.com/iAlirezaaa/CozyClay"><b>CozyClay</b></a></td>
-      <td align="right" dir="rtl">ابزار متن‌باز پیش‌تولید سه‌بعدی برای چیدمان صحنه، برنامه‌ریزی حرکت و دوربین و تهیهٔ خروجی راهنما برای تولید ویدئو با هوش مصنوعی.</td>
-    </tr>
   </tbody>
 </table>
 
 <p dir="rtl"><i>سطح بلوغ پروژه‌ها یکسان نیست؛ بعضی از آن‌ها نمونه‌های اولیه یا در حال توسعه‌اند. برای آگاهی از وضعیت واقعی هر پروژه، README همان مخزن را ببینید.</i></p>
 
 <p align="center"><a href="https://github.com/iAlirezaaa?tab=repositories"><b>مشاهدهٔ تمام ریپوهای عمومی</b></a> · <a href="https://ialirezaaa.github.io/fa/work/"><b>نمونه‌کارها</b></a></p>
+
+---
+
+## ابزارهای بررسی‌شده برای پیش‌تولید
+
+<p dir="rtl"><a href="https://github.com/iAlirezaaa/CozyClay"><b>CozyClay</b></a> فورک من از <a href="https://github.com/HaD0Yun/CozyClay">ابزار متن‌باز ساختهٔ Doyun در NomaDamas</a> است؛ مرجعی برای بررسی چیدمان صحنه، برنامه‌ریزی دوربین و تحویل خروجی به فرایند تولید ویدئو با هوش مصنوعی.</p>
 
 ---
 
