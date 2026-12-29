@@ -57,7 +57,6 @@ Real public repositories from my GitHub account, with working project descriptio
 | **[Boardloom](https://github.com/iAlirezaaa/boardloom)** | A visual production board for organizing image assets, shots, references and tasks. |
 | **[Digital Ink](https://github.com/iAlirezaaa/typing-machine)** | A nostalgic, offline-capable typewriter for Persian and English. **[Try it](https://ialirezaaa.github.io/typing-machine/)** |
 | **[Veyra](https://github.com/iAlirezaaa/veyra-browser)** | A local-first, bilingual Chromium workspace for tabs, bookmarks and opt-in AI chat archiving. |
-| **[CozyClay](https://github.com/iAlirezaaa/CozyClay)** | Open-source previs: block a scene in a browser, plan camera and motion, then export guidance for AI video. |
 
 *Projects have different maturity levels. Some are actively developed prototypes, not finished commercial products. Their repositories document current capabilities and limitations.*
 
@@ -66,6 +65,12 @@ Real public repositories from my GitHub account, with working project descriptio
 [**Browse all public repositories**](https://github.com/iAlirezaaa?tab=repositories) · [**Visit the portfolio**](https://ialirezaaa.github.io/work/)
 
 </div>
+
+---
+
+### Tools explored for previs research
+
+**[CozyClay](https://github.com/iAlirezaaa/CozyClay)** is my fork of the [upstream open-source previs tool by Doyun at NomaDamas](https://github.com/HaD0Yun/CozyClay), a research reference for scene blocking, camera planning and AI-video handoff.
 
 ---
 
