@@ -12,7 +12,11 @@
 
 [![Animated introduction](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3600&pause=900&color=EF4B32&center=true&vCenter=true&width=780&height=50&lines=Animation+Director+%7C+Worldbuilder;Creative+Technologist+%7C+Open+Source+Maker;Where+storytelling+meets+intelligent+systems)](https://github.com/iAlirezaaa)
 
-**I direct stories, design worlds, and build tools for people who create.**
+# Alireza Asgarpour | Hades III (Hades 3rd)
+
+**Animation director · Screenwriter · AI workflow lead**
+
+I direct stories, design worlds, and build tools for people who create.
 
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-EF4B32?style=for-the-badge&logo=githubpages&logoColor=white)](https://ialirezaaa.github.io/)
 [![Persian portfolio](https://img.shields.io/badge/PERSIAN%20%2F%20FA-292929?style=for-the-badge&logoColor=white)](https://ialirezaaa.github.io/fa/)
@@ -26,13 +30,19 @@
 
 ### The creator behind the realm
 
-I am **Alireza Asgarpour** — an animation director, visual storyteller, and creative technologist.
+I am **Alireza Asgarpour (علیرضا عسگرپور)**, also known as **Hades III / Hades 3rd (هادس سوم)** — an animation director, screenwriter, visual storyteller and AI workflow lead.
 
 My work connects **animation production, storytelling, worldbuilding, procedural tools, and agentic software**. I care about cinematic decisions and practical systems equally: tools should help creators think clearly, maintain continuity, and make better work.
 
 **HADES** is the creative realm. **HADES THE THIRD** is its creator identity. The work spans original stories, visual experiences, and independent software projects.
 
 > **Build worlds. Give ideas a form. Make the process more human.**
+
+---
+
+### Animation and creative work
+
+My animation credits include co-directing **ESPOIR** with Samaneh Rasoul, writing and assistant direction on **Dandelions**, title and musical-sequence direction on **Babatoto**, and production work on **Dolphin Boy 2**. See the [professional biography of Alireza Asgarpour](https://ialirezaaa.github.io/about/) and the [animation portfolio and individual credits](https://ialirezaaa.github.io/work/). For Persian readers: [دربارهٔ علیرضا عسگرپور](https://ialirezaaa.github.io/fa/about/) and [آثار و سوابق انیمیشن](https://ialirezaaa.github.io/fa/work/).
 
 ---
 
@@ -100,7 +110,7 @@ Real public repositories from my GitHub account, with working project descriptio
 
 ### In Persian · فارسی
 
-**علیرضا عسگرپور** — کارگردان انیمیشن، طراح جهان داستانی و توسعه‌دهندهٔ ابزارهای خلاق.
+**علیرضا عسگرپور (هادس سوم)** — کارگردان انیمیشن، فیلم‌نامه‌نویس و راهبر جریان‌های کاری هوش مصنوعی.
 
 «هادس» نام یک جهان خلاق است و «هادس سوم» هویت سازندهٔ آن. در اینجا پروژه‌هایی از روایت و تولید انیمیشن تا ابزارهای متن‌باز، هوش مصنوعی و نرم‌افزارهای خلاق را توسعه می‌دهم.
 
