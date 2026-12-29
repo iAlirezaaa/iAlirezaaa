@@ -42,7 +42,7 @@ My work connects **animation production, storytelling, worldbuilding, procedural
 
 ### Animation and creative work
 
-My animation credits include co-directing **ESPOIR** with Samaneh Rasoul, writing and assistant direction on **Dandelions**, title and musical-sequence direction on **Babatoto**, and production work on **Dolphin Boy 2**. See the [professional biography of Alireza Asgarpour](https://ialirezaaa.github.io/about/) and the [animation portfolio and individual credits](https://ialirezaaa.github.io/work/). For Persian readers: [دربارهٔ علیرضا عسگرپور](https://ialirezaaa.github.io/fa/about/) and [آثار و سوابق انیمیشن](https://ialirezaaa.github.io/fa/work/).
+My animation credits include co-directing **ESPOIR** with Samaneh Rasoul, writing and assistant direction on **Dandelions**, title and musical-sequence direction on **Babatoto**, production coordination and post-production on the **Dolphin Boy animated series**, and planning and execution of the **Dolphin Boy 2 promotional campaign**, including its AI-assisted strand. See the [professional biography of Alireza Asgarpour](https://ialirezaaa.github.io/about/) and the [animation portfolio and individual credits](https://ialirezaaa.github.io/work/). For Persian readers: [دربارهٔ علیرضا عسگرپور](https://ialirezaaa.github.io/fa/about/) and [آثار و سوابق انیمیشن](https://ialirezaaa.github.io/fa/work/).
 
 ---
 
